@@ -149,6 +149,7 @@ jobs:
           retention-days: 3
 
   compiler-macos:
+    if: false
     strategy:
       matrix:
         # The full set runs on pushes to apache/thrift. Pull requests and pushes

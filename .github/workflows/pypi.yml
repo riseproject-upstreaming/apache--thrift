@@ -104,14 +104,6 @@ jobs:
             runner: ubuntu-latest
             archs: riscv64
             build: "cp310-musllinux_* cp311-musllinux_* cp312-musllinux_* cp313-musllinux_* cp314-musllinux_*"
-          - platform: macos-x86_64
-            runner: macos-15-intel
-            archs: x86_64
-            build: "cp310-macosx_* cp311-macosx_* cp312-macosx_* cp313-macosx_* cp314-macosx_*"
-          - platform: macos-arm64
-            runner: macos-15
-            archs: arm64
-            build: "cp310-macosx_* cp311-macosx_* cp312-macosx_* cp313-macosx_* cp314-macosx_*"
           - platform: windows-amd64
             runner: windows-latest
             archs: AMD64
